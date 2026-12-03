@@ -1,4 +1,13 @@
 # 🌾 Crop Recommendation System
+<img width="1878" height="901" alt="Screenshot 2026-03-30 095417" src="https://github.com/user-attachments/assets/b60ed89a-63ad-4cb2-a830-c05d45d8dc1b" />
+<img width="1601" height="804" alt="Screenshot 2026-03-30 095446" src="https://github.com/user-attachments/assets/f4131bb9-50d2-44c5-bcca-044d4c450c1f" />
+<img width="1316" height="650" alt="Screenshot 2026-04-01 071433" src="https://github.com/user-attachments/assets/50ee3620-de51-4715-838f-e31dc99a81df" />
+<img width="1836" height="840" alt="Screenshot 2026-04-01 091355" src="https://github.com/user-attachments/assets/366c1fce-171f-4ce1-8e54-74b980ba4263" />
+<img width="882" height="460" alt="Screenshot 2026-04-17 182021" src="https://github.com/user-attachments/assets/eb9b7ac1-8214-46a9-9642-bddd24ef3fcd" />
+
+
+
+
 
 > AI-powered multi-model ensemble that recommends the best crop based on
 > soil nutrients, climate conditions, and engineered agronomic features.
